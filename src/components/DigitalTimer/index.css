@@ -1,0 +1,91 @@
+.mainc {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Roboto;
+}
+
+.heading1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.maintimers {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.timers {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/digital-timer-elapsed-bg.png');
+  background-size: cover;
+  background-position: center;
+  width: 300px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.whites {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.timecount {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.status {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.timers2 {
+  margin-left: 40px;
+}
+
+.buttons-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.icons {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.set-timer-text {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.adjust-row {
+  display: flex;
+  align-items: center;
+}
+
+.plusminus {
+  font-size: 25px;
+  padding: 5px 15px;
+  cursor: pointer;
+}
+
+.limit-box {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0 20px;
+}
